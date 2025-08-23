@@ -1,2 +1,8 @@
 # log-utils
-A simple toolset for logging and tracking developer activity. WIP utilities in Bash and Markdown.
+
+A simple developer logging toolkit.
+
+## Features
+- Bash-based logging
+- Markdown changelogs
+- GitHub Action compatible
